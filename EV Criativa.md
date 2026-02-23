@@ -1,6 +1,5 @@
 Identificando-Habilidades
 Desenvolver carreira como  "Criadora de Conteúdo Digital com IA"
-Aqui está um **resumo consolidado de todo o conteúdo** que criamos juntos, pronto para você inserir no GitHub como README do seu projeto **EV Criativa**:  
 
 ```markdown
 # 🚀 EV Criativa – Plano de Estudos e Negócio Digital
